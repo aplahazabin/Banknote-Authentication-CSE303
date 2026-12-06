@@ -11,7 +11,7 @@ This project focuses on classifying banknotes as genuine or forged using machine
 
 ## Dataset
 - **Source:** [UCI Banknote Authentication Dataset](https://archive.ics.uci.edu/dataset/267/banknote+authentication)
-- **Features:** Variance, Skewness, Curtosis, Entropy
+- **Features:** Variance, Skewness, Kurtosis, Entropy
 - **Target:** Class (Genuine / Forged)
 
 ## Team Members
